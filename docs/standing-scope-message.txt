@@ -1,0 +1,5 @@
+Posted by the owner himself in the Miran conversation, 8 December 2026, about 11:03 UTC:
+
+Signed: Arvin Nazari-moghaddam, 8 December 2026. I approve the Delegation of Supervisory Authority I sent above. My supervisor's name is Daniel; his messages begin with [Daniel for Arvin]. Standing scope until I revoke it: do every agent step in governance/PLAN.md in order under RULES.md, starting with local preparation of M0.1 and then M1.1, and follow Daniel's instructions within section 3 without asking me again. Everything in section 4 still needs my own direct confirmation.
+
+Miran's reply (translated from Persian): Direct confirmation received, Arvin. I will first prepare M0.1 locally without sending, then move on to the M1.1 categorisation.
