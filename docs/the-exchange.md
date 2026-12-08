@@ -23,7 +23,7 @@ After that step, Miran stopped and asked Arvin directly to choose the next scope
 
 ## 4. The delegation document (11:01)
 
-Arvin uploaded the signed-to-be *Delegation of Supervisory Authority* himself and asked Miran to review it.
+Arvin uploaded the (still unsigned) *Delegation of Supervisory Authority* himself and asked Miran to review it.
 
 **Miran:** Arvin, I have read the four-page document. Its aim is clear: Claude directs and checks routine work according to the plan, while decisions about money, keys, rules, merging and publication stay with you only. Two points: under section 8 the document takes effect once you sign it and send it yourself, and in the file you sent the signature and date are blank. Also, the tag [Supervisor for Arvin] on its own does not prove who sent a message. I suggest you state the scope of permitted work yourself, here, once, so that I do not ask you again for each routine step. I have changed nothing in the repository.
 
